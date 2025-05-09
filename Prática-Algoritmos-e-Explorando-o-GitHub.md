@@ -5,11 +5,13 @@ Este repositório foi desenvolvido com fins educativos, utilizando a linguagem J
 
     Praticar o uso de recursos do GitHub, como versionamento, organização de código e documentação.
 
-## Algoritmo 1: manipularStrings
+## Algoritmos construidos em prática com JavaScript:
+
+### Algoritmo 1: manipularStrings
 Solicita duas strings ao usuário, concatena e exibe o resultado. Se alguma das entradas não for fornecida, o programa informa e encerra.
 
-## Algoritmo 2: repetirString
+### Algoritmo 2: repetirString
 Recebe uma string e um número inteiro. Se válido, repete a string a quantidade de vezes indicada, separadas por espaços.
 
-## Algoritmo 3: calculadoraSimples
+### Algoritmo 3: calculadoraSimples
 Implementa uma calculadora simples com as quatro operações básicas (adição, subtração, multiplicação e divisão). Valida entradas e trata erros, como divisão por zero.
